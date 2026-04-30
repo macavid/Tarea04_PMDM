@@ -1,9 +1,40 @@
 <resources>
     <string name="app_name">SpyroTheDragon</string>
+
     <string name="worlds">Mundos</string>
     <string name="characters">Personajes</string>
     <string name="collectibles">Coleccionables</string>
+
     <string name="title_about">Acerca de</string>
     <string name="text_about">Aplicación desarrollada por \n <b>Lindsay Barrero Martínez.</b></string>
     <string name="accept">Aceptar</string>
+
+    <string name="guide_spyro_icon">Spyro</string>
+    <string name="guia_spyro_dragon">Guía de Spyro The Dragon</string>
+    <string name="bienvenida_o">Bienvenido a la guía interactiva.</string>
+    <string name="inicio">Comenzar</string>
+    <string name="fin_de_la_guia">Omitir guía</string>
+
+    <string name="guia_siguiente">Siguiente</string>
+    <string name="guia_omitir">Omitir</string>
+
+    <string name="guia_personajes_titulo">Personajes</string>
+    <string name="guia_personajes_cuerpo">Aquí podrás explorar a todos los personajes del mundo de Spyro.</string>
+    <string name="guia_mundos_titulo">Mundos</string>
+    <string name="guia_mundos_cuerpo">En esta pestaña encontrarás los mundos disponibles del universo de Spyro.</string>
+    <string name="guia_coleccionables_titulo">Coleccionables</string>
+    <string name="guia_coleccionables_cuerpo">Aquí podrás consultar huevos, gemas, libélulas y otros objetos importantes de la aventura.</string>
+    <string name="guia_info_titulo">Información</string>
+    <string name="guia_info_cuerpo">Este icono abre el apartado Acerca de, donde aparece la identificación del desarrollador.</string>
+
+    <string name="final_de_la_guia">Guía completada</string>
+    <string name="guia_final_resumen">Personajes visitados\nMundos localizados\nColeccionables explicados\nIcono de información encontrado\n\nYa puedes usar la app y seguir explorando el universo de Spyro.</string>
+    <string name="guia_uso_spyro">Usar la app</string>
+
+    <string name="easter_egg_ripto_pista">El easter egg se activa manteniendo pulsado a Ripto.</string>
+    <string name="easter_egg_ripto_titulo">El poder de Ripto</string>
+    <string name="easter_egg_ripto_subtitulo">La joya del cetro despierta y llena la pantalla de magia.</string>
+    <string name="easter_egg_ripto_cerrar">Toca la pantalla para volver</string>
+    <string name="video_no_disponible">Vídeo no disponible.</string>
+    <string name="video_error">No se pudo reproducir el vídeo.</string>
 </resources>

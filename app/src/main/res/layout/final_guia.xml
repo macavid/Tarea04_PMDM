@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/final_guia"
+    android:background="#A6571187"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="28dp">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/final_de_la_guia"
+        android:textColor="@android:color/white"
+        android:textSize="26sp"
+        android:textStyle="bold"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/texto_guia_resumen"
+        android:layout_marginTop="18dp"
+        android:background="@drawable/color_burbuja_guia"
+        android:lineSpacingExtra="8dp"
+        android:padding="20dp"
+
+
+        android:text="@string/guia_final_resumen"
+        android:textColor="#2A1835"
+        android:textSize="16sp"
+       />
+
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/boton_finalizar_guia"
+        android:layout_marginTop="24dp"
+        android:text="@string/guia_uso_spyro"
+        android:textColor="@android:color/black"
+        android:backgroundTint="@color/yellow"/>
+</LinearLayout>

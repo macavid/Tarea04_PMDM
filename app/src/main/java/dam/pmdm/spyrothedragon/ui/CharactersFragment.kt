@@ -1,12 +1,15 @@
 package dam.pmdm.spyrothedragon.ui
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import android.widget.Toast
 import androidx.fragment.app.Fragment
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
+import dam.pmdm.spyrothedragon.EasterEggRiptoActivity
 import dam.pmdm.spyrothedragon.R
 import dam.pmdm.spyrothedragon.adapters.CharactersAdapter
 import dam.pmdm.spyrothedragon.databinding.FragmentCharactersBinding
@@ -34,7 +37,9 @@ class CharactersFragment : Fragment() {
 
         recyclerView = binding.recyclerViewCharacters
         recyclerView.layoutManager = LinearLayoutManager(requireContext())
-        adapter = CharactersAdapter(charactersList)
+        adapter = CharactersAdapter(charactersList) { character ->
+            gestionarPulsacionLarga(character)
+        }
         recyclerView.adapter = adapter
 
         loadCharacters()
@@ -84,5 +89,21 @@ class CharactersFragment : Fragment() {
         } catch (e: Exception) {
             e.printStackTrace()
         }
+    }
+
+    private fun gestionarPulsacionLarga(character: Character) {
+        val isRipto = character.name.equals("Ripto", ignoreCase = true)
+            || character.image.equals("ripto", ignoreCase = true)
+
+        if (!isRipto) {
+            Toast.makeText(
+                requireContext(),
+                getString(R.string.easter_egg_ripto_pista),
+                Toast.LENGTH_SHORT
+            ).show()
+            return
+        }
+
+        startActivity(Intent(requireContext(), EasterEggRiptoActivity::class.java))
     }
 }

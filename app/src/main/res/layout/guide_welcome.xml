@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/guideWelcome"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#A6571187"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="28dp">
+
+    <ImageView
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:contentDescription="@string/guide_spyro_icon"
+        android:src="@drawable/spyro" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:gravity="center"
+        android:text="@string/guia_spyro_dragon"
+        android:textColor="@android:color/white"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"
+        android:text="@string/bienvenida_o"
+        android:textColor="#FFF6C8"
+        android:textSize="17sp" />
+
+    <Button
+        android:id="@+id/buttonGuideStart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:backgroundTint="@color/yellow"
+        android:text="@string/inicio"
+        android:textColor="@android:color/black" />
+
+    <Button
+        android:id="@+id/buttonGuideSkipWelcome"
+        style="?attr/borderlessButtonStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/ic_launcher_background"
+        android:text="@string/fin_de_la_guia"
+        android:textColor="@android:color/white" />
+</LinearLayout>
